@@ -39,7 +39,7 @@ Next, let's download the GWAS summary statistics we'll be analyzing. This code s
 
     wget https://data.broadinstitute.org/alkesgroup/SLDP/CD.pss.tar.gz &&
     tar -zxf CD.pss.tar.gz &&
-    rm CD.sumstats.tar.gz
+    rm CD.pss.tar.gz
 
 ## Run `sldp`
 
