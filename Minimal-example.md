@@ -54,3 +54,17 @@ We're now ready to run `sldp` on our data. The following command will do so.
         --ld-blocks pickrell_ldblocks.hg19.eur.bed \    # LD block boundaries
         --svd-stem svds_95percent/ \                    # SVDs of LD blocks
         --bfile-chr plink_files/1000G.EUR.QC.hm3_noMHC. # SNP metadata
+
+## Creating a config file to store defaults
+
+To make your life easier, you can store some of the uninteresting options for `sldp` and its associated utilities in a config file so that you don't have to re-type them as command-line options many times. To do this, create a file called `sldp.config.json` in the working directory, and try copying the following contents into the file. (The example below includes settings for other `sldp`-associated utilities as well, so you may not recognize all the entries.)
+
+    {
+        "print-snps":"1000G_hm3_noMHC.rsid",
+        "svd-snps":"1000G_hm3_noMHC.rsid",
+        "bfile-chr":"plink_files/1000G.EUR.QC.",
+        "bfile-reg-chr":"plink_files/1000G.EUR.QC.hm3_noMHC.",
+        "ldscores-chr":"LDscore/LDscore.",
+        "svd-stem":"svds_95percent/",
+        "ld-blocks":"pickrell_ldblocks.hg19.eur.bed"
+    }
