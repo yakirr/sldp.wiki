@@ -28,9 +28,9 @@ Next, let's download the reference panel information that we'll need. This has t
     wget https://data.broadinstitute.org/alkesgroup/SLDP/svds_95percent.tar              #SVDs of LD blocks
     tar -xf svds_95percent.tar
     rm svds_95percent.tar
-    wget https://data.broadinstitute.org/alkesgroup/SLDP/KG3.tar.gz                      #SNP metadata
-    tar -xzf KG3.tar.gz
-    rm KG3.tar.gz
+    wget https://data.broadinstitute.org/alkesgroup/SLDP/KG3.hm3.tar.gz                  #SNP metadata
+    tar -xzf KG3.hm3.tar.gz
+    rm KG3.hm3.tar.gz
 
 ### GWAS summary statistics for Crohn's disease
 Next, let's download the GWAS summary statistics we'll be analyzing. This code snippet downloads a version of the summary statistics that is preprocessed so that, e.g., its SNPs and allele codings match those of our reference panel. If you'd like to process your own summary statistics, see our [[preprocessing instructions (coming soon)|preproc]].
@@ -49,4 +49,4 @@ We're now ready to run `sldp` on our data. The following command will do so.
         --outfile-stem CD.Irf1 \           # desired output file stem
         --ld-blocks pickrell_ldblocks.hg19.eur.bed \  # LD block boundaries
         --svd-stem svds_95percent/ \       # SVDs of LD blocks
-        --bfile-chr KG3/                   # SNP metadata
+        --bfile-chr KG3.hm3/               # SNP metadata
