@@ -17,9 +17,9 @@ You can browse a set of 382 signed LD profiles by navigating to the `annots` fol
 
 Next, let's download the signed background model that we'll want to control for. This set of signed LD profiles allows us to control for systematic signed effects of minor alleles, which could arise from either population stratification or negative selection.
 
-    wget https://data.broadinstitute.org/alkesgroup/SLDP/background/maf5.tar
-    tar -xf maf5.tar
-    rm maf5.tar
+    wget https://data.broadinstitute.org/alkesgroup/SLDP/background/maf5.tar.gz
+    tar -xzf maf5.tar.gz
+    rm maf5.tar.gz
 
 ### Reference panel information
 Next, let's download the reference panel information that we'll need. This has two parts: singular value decompositions of LD blocks, and SNP metadata. As before, if you'd like to create your own versions of these, see our [[preprocessing instructions (coming soon)|preproc]].
