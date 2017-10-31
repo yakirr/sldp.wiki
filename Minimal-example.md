@@ -22,15 +22,15 @@ Next, let's download the signed background model that we'll want to control for.
     rm maf5.tar
 
 ### Reference panel information
-Next, let's download the reference panel information that we'll need. This has two parts: singular value decompositions of LD blocks, and LD scores (see the [LD score wiki](https://github.com/bulik/ldsc/wiki)). The code snippet below will download both. As before, if you'd like to create your own versions of these, see our [[preprocessing instructions (coming soon)|preproc]].
+Next, let's download the reference panel information that we'll need. This has two parts: singular value decompositions of LD blocks, and SNP metadata. As before, if you'd like to create your own versions of these, see our [[preprocessing instructions (coming soon)|preproc]].
 
     wget https://data.broadinstitute.org/alkesgroup/SLDP/pickrell_ldblocks.hg19.eur.bed  #LD block boundaries
     wget https://data.broadinstitute.org/alkesgroup/SLDP/svds_95percent.tar              #SVDs of LD blocks
     tar -xf svds_95percent.tar
     rm svds_95percent.tar
-    wget https://data.broadinstitute.org/alkesgroup/SLDP/ldscores.tar.gz                 #LD scores
-    tar -xzf ldscores.tar.gz
-    rm ldscores.tar.gz
+    wget https://data.broadinstitute.org/alkesgroup/SLDP/KG3.tar.gz                      #SNP metadata
+    tar -xzf KG3.tar.gz
+    rm KG3.tar.gz
 
 ### GWAS summary statistics for Crohn's disease
 Next, let's download the GWAS summary statistics we'll be analyzing. This code snippet downloads a version of the summary statistics that is preprocessed so that, e.g., its SNPs and allele codings match those of our reference panel. If you'd like to process your own summary statistics, see our [[preprocessing instructions (coming soon)|preproc]].
@@ -46,4 +46,6 @@ We're now ready to run `sldp` on our data. The following command will do so.
     sldp --pss-chr CD.KG3.95/ \            # sumstats to analyze
         --sannot-chr SydhK562Irf1Ifng6h/ \ # signed LD profile to use
         --background maf5/ \               # signed LD profiles to control for
-        --outfile-stem CD.Irf1
+        --outfile-stem CD.Irf1 \           # desired output file stem
+        --bfile-chr KG3/                   # SNP metadata
+        --svd-stem svds_95percent/         # SVDs of LD blocks
