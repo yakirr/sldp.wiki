@@ -8,6 +8,7 @@ Before beginning, make sure you've installed `sldp` by following the instruction
 
 ### Signed LD profiles
 First, let's download the signed LD profile for IRF1 binding. If you'd like to create your own signed LD profiles, either because you have a new annotation or would like to use a different reference panel, take a look at our [[preprocessing instructions (coming soon)|preproc]].
+
     wget https://data.broadinstitute.org/alkesgroup/SLDP/annots/SydhK562Irf1Ifng6h.tar
     tar -xf SydhK562Irf1Ifng6h.tar
     rm SydhK562Irf1Ifng6h.tar
@@ -15,12 +16,14 @@ First, let's download the signed LD profile for IRF1 binding. If you'd like to c
 You can browse a set of 382 signed LD profiles by navigating to the `annots` folder on our [data page](https://data.broadinstitute.org/alkesgroup/SLDP/), or [download all of them at once](https://data.broadinstitute.org/alkesgroup/SLDP/allannots.tar).
 
 Next, let's download the signed background model that we'll want to control for. This set of signed LD profiles allows us to control for systematic signed effects of minor alleles, which could arise from either population stratification or negative selection.
+
     wget https://data.broadinstitute.org/alkesgroup/SLDP/background/maf5.tar
     tar -xf maf5.tar
     rm maf5.tar
 
 ### Reference panel information
 Next, let's download the reference panel information that we'll need. This has two parts: singular value decompositions of LD blocks, and LD scores (see the [LD score wiki](https://github.com/bulik/ldsc/wiki)). The code snippet below will download both. As before, if you'd like to create your own versions of these, see our [[preprocessing instructions (coming soon)|preproc]].
+
     wget https://data.broadinstitute.org/alkesgroup/SLDP/pickrell_ldblocks.hg19.eur.bed #LD block boundaries
     wget https://data.broadinstitute.org/alkesgroup/SLDP/svds_95percent.tar #SVDs of LD blocks
     tar -xf svds_95percent.tar
@@ -31,6 +34,7 @@ Next, let's download the reference panel information that we'll need. This has t
 
 ### GWAS summary statistics for Crohn's disease
 Next, let's download the GWAS summary statistics we'll be analyzing. This code snippet downloads a version of the summary statistics that is preprocessed so that, e.g., its SNPs and allele codings match those of our reference panel. If you'd like to process your own summary statistics, see our [[preprocessing instructions (coming soon)|preproc]].
+
     wget https://data.broadinstitute.org/alkesgroup/SLDP/annots/CD.sumstats.tar
     tar -xf CD.sumstats.tar
     rm CD.sumstats.tar
@@ -38,6 +42,7 @@ Next, let's download the GWAS summary statistics we'll be analyzing. This code s
 ## Run `sldp`
 
 We're now ready to run `sldp` on our data. The following command will do so.
+
     sldp --pss-chr CD.KG3.95/ \            # sumstats to analyze
         --sannot-chr SydhK562Irf1Ifng6h/ \ # signed LD profile to use
         --background maf5/ \               # signed LD profiles to control for
