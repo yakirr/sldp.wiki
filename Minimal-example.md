@@ -32,6 +32,8 @@ Next, let's download the reference panel information that we'll need. This has t
     tar -xzf KG3.hm3.tar.gz &&
     rm KG3.hm3.tar.gz
 
+(The above downloads will take about five minutes to complete.)
+
 ### GWAS summary statistics for Crohn's disease
 Next, let's download the GWAS summary statistics we'll be analyzing. This code snippet downloads a version of the summary statistics that is preprocessed so that, e.g., its SNPs and allele codings match those of our reference panel. If you'd like to process your own summary statistics, see our [[preprocessing instructions (coming soon)|preproc]].
 
