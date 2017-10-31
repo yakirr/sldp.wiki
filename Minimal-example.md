@@ -11,7 +11,7 @@ Before beginning, make sure you've installed `sldp` by following the instruction
 ## Download required data
 
 ### Signed LD profiles
-First, let's download the signed LD profile for IRF1 binding. If you'd like to create your own signed LD profiles, either because you have a new annotation or would like to use a different reference panel, take a look at our [[preprocessing instructions (coming soon)|preproc]].
+First, let's download the signed LD profile for IRF1 binding. If you'd like to create your own signed LD profiles, either because you have a new annotation or would like to use a different reference panel, take a look at our [[preprocessing instructions|preprocessing-instructions]].
 
     wget https://data.broadinstitute.org/alkesgroup/SLDP/annots/SydhK562Irf1Ifng6h.tar &&
     tar -xf SydhK562Irf1Ifng6h.tar &&
@@ -26,7 +26,7 @@ Next, let's download the signed background model that we'll want to control for.
     rm maf5.tar.gz
 
 ### Reference panel information
-Next, let's download the reference panel information that we'll need. This has two parts: singular value decompositions of LD blocks, and SNP metadata. As before, if you'd like to create your own versions of these, see our [[preprocessing instructions (coming soon)|preproc]].
+Next, let's download the reference panel information that we'll need. This has two parts: singular value decompositions of LD blocks, and SNP metadata. As before, if you'd like to create your own versions of these, see our [[preprocessing instructions|preprocessing-instructions]].
 
     wget https://data.broadinstitute.org/alkesgroup/SLDP/pickrell_ldblocks.hg19.eur.bed && #LD block boundaries
     wget https://data.broadinstitute.org/alkesgroup/SLDP/svds_95percent.tar &&             #SVDs of LD blocks
@@ -39,7 +39,7 @@ Next, let's download the reference panel information that we'll need. This has t
 (The above downloads will take about five minutes to complete.)
 
 ### GWAS summary statistics for Crohn's disease
-Next, let's download the GWAS summary statistics we'll be analyzing. This code snippet downloads a version of the summary statistics that is preprocessed so that, e.g., its SNPs and allele codings match those of our reference panel. If you'd like to process your own summary statistics, see our [[preprocessing instructions (coming soon)|preproc]].
+Next, let's download the GWAS summary statistics we'll be analyzing. This code snippet downloads a version of the summary statistics that is preprocessed so that, e.g., its SNPs and allele codings match those of our reference panel. If you'd like to process your own summary statistics, see our [[preprocessing instructions|preprocessing-instructions]].
 
     wget https://data.broadinstitute.org/alkesgroup/SLDP/CD.pss.tar.gz &&
     tar -zxf CD.pss.tar.gz &&
