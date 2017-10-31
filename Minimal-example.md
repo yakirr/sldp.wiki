@@ -47,5 +47,6 @@ We're now ready to run `sldp` on our data. The following command will do so.
         --sannot-chr SydhK562Irf1Ifng6h/ \ # signed LD profile to use
         --background maf5/ \               # signed LD profiles to control for
         --outfile-stem CD.Irf1 \           # desired output file stem
+        --ld-blocks pickrell_ldblocks.hg19.eur.bed \  # LD block boundaries
+        --svd-stem svds_95percent/ \       # SVDs of LD blocks
         --bfile-chr KG3/                   # SNP metadata
-        --svd-stem svds_95percent/         # SVDs of LD blocks
