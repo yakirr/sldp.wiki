@@ -61,7 +61,6 @@ To make your life easier, you can store some of the uninteresting options for `s
 
     {
         "print-snps":"1000G_hm3_noMHC.rsid",
-        "svd-snps":"1000G_hm3_noMHC.rsid",
         "bfile-chr":"plink_files/1000G.EUR.QC.",
         "bfile-reg-chr":"plink_files/1000G.EUR.QC.hm3_noMHC.",
         "ldscores-chr":"LDscore/LDscore.",
