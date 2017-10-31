@@ -66,5 +66,12 @@ To make your life easier, you can store some of the uninteresting options for `s
         "bfile-reg-chr":"plink_files/1000G.EUR.QC.hm3_noMHC.",
         "ldscores-chr":"LDscore/LDscore.",
         "svd-stem":"svds_95percent/",
-        "ld-blocks":"pickrell_ldblocks.hg19.eur.bed"
+        "ld-blocks":"pickrell_ldblocks.hg19.eur.bed",
+        "background-sannot-chr":"maf5/"
     }
+
+Once you've done this, you can run the same analysis as above by typing
+
+    sldp --pss-chr CD.KG3.95/ \            # sumstats to analyze
+        --sannot-chr SydhK562Irf1Ifng6h/ \ # signed LD profile to use
+        --outfile-stem CD.Irf1             # desired output file stem
