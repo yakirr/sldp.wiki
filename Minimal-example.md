@@ -17,26 +17,26 @@ You can browse a set of 382 signed LD profiles by navigating to the `annots` fol
 
 Next, let's download the signed background model that we'll want to control for. This set of signed LD profiles allows us to control for systematic signed effects of minor alleles, which could arise from either population stratification or negative selection.
 
-    wget https://data.broadinstitute.org/alkesgroup/SLDP/background/maf5.tar.gz
-    tar -xzf maf5.tar.gz
+    wget https://data.broadinstitute.org/alkesgroup/SLDP/background/maf5.tar.gz &&
+    tar -xzf maf5.tar.gz &&
     rm maf5.tar.gz
 
 ### Reference panel information
 Next, let's download the reference panel information that we'll need. This has two parts: singular value decompositions of LD blocks, and SNP metadata. As before, if you'd like to create your own versions of these, see our [[preprocessing instructions (coming soon)|preproc]].
 
-    wget https://data.broadinstitute.org/alkesgroup/SLDP/pickrell_ldblocks.hg19.eur.bed  #LD block boundaries
-    wget https://data.broadinstitute.org/alkesgroup/SLDP/svds_95percent.tar              #SVDs of LD blocks
-    tar -xf svds_95percent.tar
-    rm svds_95percent.tar
-    wget https://data.broadinstitute.org/alkesgroup/SLDP/KG3.hm3.tar.gz                  #SNP metadata
-    tar -xzf KG3.hm3.tar.gz
+    wget https://data.broadinstitute.org/alkesgroup/SLDP/pickrell_ldblocks.hg19.eur.bed && #LD block boundaries
+    wget https://data.broadinstitute.org/alkesgroup/SLDP/svds_95percent.tar &&             #SVDs of LD blocks
+    tar -xf svds_95percent.tar &&
+    rm svds_95percent.tar &&
+    wget https://data.broadinstitute.org/alkesgroup/SLDP/KG3.hm3.tar.gz &&                 #SNP metadata
+    tar -xzf KG3.hm3.tar.gz &&
     rm KG3.hm3.tar.gz
 
 ### GWAS summary statistics for Crohn's disease
 Next, let's download the GWAS summary statistics we'll be analyzing. This code snippet downloads a version of the summary statistics that is preprocessed so that, e.g., its SNPs and allele codings match those of our reference panel. If you'd like to process your own summary statistics, see our [[preprocessing instructions (coming soon)|preproc]].
 
-    wget https://data.broadinstitute.org/alkesgroup/SLDP/CD.pss.tar.gz
-    tar -zxf CD.pss.tar.gz
+    wget https://data.broadinstitute.org/alkesgroup/SLDP/CD.pss.tar.gz &&
+    tar -zxf CD.pss.tar.gz &&
     rm CD.sumstats.tar.gz
 
 ## Run `sldp`
