@@ -24,11 +24,11 @@ Next, let's download the signed background model that we'll want to control for.
 ### Reference panel information
 Next, let's download the reference panel information that we'll need. This has two parts: singular value decompositions of LD blocks, and LD scores (see the [LD score wiki](https://github.com/bulik/ldsc/wiki)). The code snippet below will download both. As before, if you'd like to create your own versions of these, see our [[preprocessing instructions (coming soon)|preproc]].
 
-    wget https://data.broadinstitute.org/alkesgroup/SLDP/pickrell_ldblocks.hg19.eur.bed #LD block boundaries
-    wget https://data.broadinstitute.org/alkesgroup/SLDP/svds_95percent.tar #SVDs of LD blocks
+    wget https://data.broadinstitute.org/alkesgroup/SLDP/pickrell_ldblocks.hg19.eur.bed  #LD block boundaries
+    wget https://data.broadinstitute.org/alkesgroup/SLDP/svds_95percent.tar              #SVDs of LD blocks
     tar -xf svds_95percent.tar
     rm svds_95percent.tar
-    wget https://data.broadinstitute.org/alkesgroup/SLDP/ldscores.tar.gz #LD scores
+    wget https://data.broadinstitute.org/alkesgroup/SLDP/ldscores.tar.gz                 #LD scores
     tar -xzf ldscores.tar.gz
     rm ldscores.tar.gz
 
