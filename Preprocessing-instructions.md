@@ -1,4 +1,4 @@
-This page describes how to pre-process the data behind the [[minimal example|min-example]].
+This page describes how to pre-process the data behind the [[minimal example|minimal-example]].
 
 ## For summary statistics
 
@@ -30,7 +30,7 @@ You can now preprocess your summary statistics with `sldp` by running the follow
         --ldscores-chr LDscore/LDscore. \
         --ld-blocks pickrell_ldblocks.hg19.eur.bed
 
-You can save yourself some typing by creating the config file described in the [[minimal example|min-example#creating-a-config-file-to-store-defaults]] tutorial) and then just running
+You can save yourself some typing by creating the config file described in the [[minimal example|minimal-example#creating-a-config-file-to-store-defaults]] tutorial) and then just running
 
     preprocesspheno --sumstats-stem CD \
         --refpanel-name KG3.95 \
@@ -44,7 +44,7 @@ The `preprocessannot` tool from the `sldp` package turns signed functional annot
     tar -xzf KG3.tar.gz &&
     rm KG3.tar.gz
 
-(Note that this is different from the download of `KG3.hm3.tar.gz` that you carried out in the [[minimal example|min-example]]; that reference panel only has information on the approximately 1 million SNPs that are used in the actual regression performed by `sldp`.)The input format for signed functional annotations has two options
+(Note that this is different from the download of `KG3.hm3.tar.gz` that you carried out in the [[minimal example|minimal-example]]; that reference panel only has information on the approximately 1 million SNPs that are used in the actual regression performed by `sldp`.)The input format for signed functional annotations has two options
 
 Next, you'll need a signed functional annotation. The input format for this is to have one file per chromosome, with filenames in the format name.i.sannot.gz, where i represents chromosome number and runs from 1 to 22. Each of these files should be tab-delimited, should contain one line per SNP, and should look like this
 
@@ -55,7 +55,7 @@ Next, you'll need a signed functional annotation. The input format for this is t
 
 where `A1` denotes the effect allele and `annotname` denotes the name of the annotation. To save space, you can also omit the first three columns; in this case, the software will read the SNP names and allele codings from the reference panel. However, if you do this, you must ensure that the annotation contains the same SNPs in the same order and with the same allele coding as the reference panel! If not, you will find nothing in your data.
 
-Let's pre-process the IRF1 annotation used in the [[minimal example|min-example]]. To do this, first download the signed functional annotation
+Let's pre-process the IRF1 annotation used in the [[minimal example|minimal-example]]. To do this, first download the signed functional annotation
 
     wget https://data.broadinstitute.org/alkesgroup/SLDP/annots/SydhK562Irf1Ifng6h.tar &&
     tar -xf SydhK562Irf1Ifng6h.tar &&
@@ -70,7 +70,7 @@ You can then run the `preprocessannot` tool as follows.
         --print-snps 1000G_hm3_noMHC.rsid \
         --ld-blocks pickrell_ldblocks.hg19.eur.bed
 
-As above, if you've created a [[config file|min-example#creating-a-config-file-to-store-defaults]]) then you can just run
+As above, if you've created a [[config file|minimal-example#creating-a-config-file-to-store-defaults]] then you can just run
 
     preprocessannot --sannot-chr SydhK562Irf1Ifng6h/ \
         --config sldp.config.json
@@ -94,6 +94,6 @@ Then run
         --print-snps 1000G_hm3_noMHC.rsid \
         --ld-blocks pickrell_ldblocks.hg19.eur.bed
 
-or, if you've created a [[config file|min-example#creating-a-config-file-to-store-defaults]]), you can just run
+or, if you've created a [[config file|minimal-example#creating-a-config-file-to-store-defaults]], you can just run
 
     preprocessrefpanel --config sldp.config.json
