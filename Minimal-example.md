@@ -74,4 +74,5 @@ Once you've done this, you can run the same analysis as above by typing
 
     sldp --pss-chr CD.KG3.95/ \            # sumstats to analyze
         --sannot-chr SydhK562Irf1Ifng6h/ \ # signed LD profile to use
-        --outfile-stem CD.Irf1             # desired output file stem
+        --outfile-stem CD.Irf1 \           # desired output file stem
+        --config sldp.config.json          # path to config file
