@@ -41,6 +41,8 @@ Next, let's download the GWAS summary statistics we'll be analyzing. This code s
     tar -zxf CD.pss.tar.gz &&
     rm CD.pss.tar.gz
 
+(This download also includes the original, unprocessed summary statistics in the file `CD.sumstats.gz`.)
+
 ## Run `sldp`
 
 We're now ready to run `sldp` on our data. The following command will do so.
@@ -49,6 +51,6 @@ We're now ready to run `sldp` on our data. The following command will do so.
         --sannot-chr SydhK562Irf1Ifng6h/ \ # signed LD profile to use
         --background maf5/ \               # signed LD profiles to control for
         --outfile-stem CD.Irf1 \           # desired output file stem
-        --ld-blocks pickrell_ldblocks.hg19.eur.bed \  # LD block boundaries
-        --svd-stem svds_95percent/ \       # SVDs of LD blocks
-        --bfile-chr KG3.hm3/               # SNP metadata
+        --ld-blocks pickrell_ldblocks.hg19.eur.bed \    # LD block boundaries
+        --svd-stem svds_95percent/ \                    # SVDs of LD blocks
+        --bfile-chr plink_files/1000G.EUR.QC.hm3_noMHC. # SNP metadata
