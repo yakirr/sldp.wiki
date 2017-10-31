@@ -2,14 +2,14 @@ This page describes how to pre-process the data behind the [[minimal example|min
 
 ## For summary statistics
 
-(Note: this section requires that you have a [pre-processed reference panel](#For-reference-panels).)
+(Note: this section requires that you have a [pre-processed reference panel](#for-reference-panels).)
 
-Summary statistics are pre-processed using the `preprocesspheno` tool from the `sldp` package. This tool does things like retaining only the SNPs that are also in the reference panel, harmonizing allele codings to the reference panel, and multiplying the summary statistics by the `sldp` regression weights. The tool requires as input one file, either plain-text or `gzip`-ed, that is tab-delimited and looks like the following:
+Summary statistics are pre-processed using the `preprocesspheno` tool from the `sldp` package. This tool does things like retaining only the SNPs that are also in the reference panel, harmonizing allele codings to the reference panel, and multiplying the summary statistics by the `sldp` regression weights. The tool requires as input one file, either plain-text or `gzip`-ed, that is tab-delimited and looks like the following.
 
     SNP     A1      A2      Z       N
-    rs7526076       A       G       -1.302  20883.000
-    rs4075116       T       C       1.455   20883.000
-    rs3934834       T       C       0.243   20883.000
+    rs7526076       A       G       -1.302  20883
+    rs4075116       T       C       1.455   20883
+    rs3934834       T       C       0.243   20883
     ...
 
 If your summary statistics aren't in this format, one way to get them there is by using the [munge_sumstats](https://github.com/bulik/ldsc/blob/master/munge_sumstats.py) script from the `ldsc` project.
