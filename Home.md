@@ -1,4 +1,4 @@
-Welcome to the `sldp` wiki! To get started, check out the [[minimal example|min-example]] tutorial to get up and running as quickly as possible.
+Welcome to the `sldp` wiki! To get started, check out the [[minimal example|minimal-example]] tutorial to get up and running as quickly as possible.
 
 If you're looking for information on how to process either your signed functional annotation, your summary statistics, or your reference panel for use with `sldp`, look at our [[preprocessing instructions|preprocessing-instructions]]. Remember that you can also download pre-processed signed functional annotations as well as a pre-processed reference panel from the `sldp` [data page](https://data.broadinstitute.org/alkesgroup/SLDP/).
 
