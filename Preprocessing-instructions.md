@@ -52,6 +52,7 @@ Next, you'll need a signed functional annotation. The input format for this is t
     rs7526076  A       G       0.3
     rs4075116  T       C       0
     rs3934834  T       C       -0.9
+    ...
 
 where `A1` denotes the effect allele and `annotname` denotes the name of the annotation. To save space, you can also omit the first three columns; in this case, the software will read the SNP names and allele codings from the reference panel. However, if you do this, you must ensure that the annotation contains the same SNPs in the same order and with the same allele coding as the reference panel! If not, you will find nothing in your data.
 
