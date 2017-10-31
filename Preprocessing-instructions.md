@@ -36,6 +36,8 @@ You can save yourself some typing by creating the config file described in the [
         --refpanel-name KG3.95 \
         --config sldp.config.json
 
+Note: if you want to parallelize this over chromosomes, you can have the `preprocesspheno` command just look at the i-th chromosome by adding the flag `--chroms i`.
+
 ## For signed functional annotations
 
 The `preprocessannot` tool from the `sldp` package turns signed functional annotations into signed LD profiles. To get started, you need a reference panel with genotype information at the same set of SNPs that you'll have a signed functional annotation for. The match doesn't have to be perfect, but the better it is, the better powered you'll be. You can download a reference panel with information on approximately 10 million SNPs created from 1000 Genomes Phase 3 Europeans using the following code.
@@ -78,6 +80,8 @@ As above, if you've created a [[config file|minimal-example#creating-a-config-fi
 
 If you've correctly pre-processed your annotation, you should see the files `SydhK562Irf1Ifng6h/{1..22}.RV.gz`, which are the signed LD profiles of the annotation, along with the files `SydhK562Irf1Ifng6h/{1..22}.info`, which contain basic information about the annotation.
 
+Note: if you want to parallelize this procedure over chromosomes, you can have the `preprocessannot` command just look at the i-th chromosome by adding the flag `--chroms i`.
+
 ## For reference panels
 
 The `preprocessrefpanel` tool from the `sldp` package computes a truncated singular value decomposition (SVD) for each LD block in the reference panel. These SVDs are later used to weight the regression conducted by `sldp`.
@@ -98,3 +102,5 @@ Then run
 or, if you've created a [[config file|minimal-example#creating-a-config-file-to-store-defaults]], you can just run
 
     preprocessrefpanel --config sldp.config.json
+
+Note: pre-processing the reference panel can take a while. If you want to parallelize the procedure over chromosomes, you can have the `preprocessrefpanel` command just look at the i-th chromosome by adding the flag `--chroms i`.
