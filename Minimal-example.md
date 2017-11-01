@@ -51,12 +51,12 @@ Next, let's download the GWAS summary statistics we'll be analyzing. This code s
 
 We're now ready to run `sldp` on our data. The following command will do so.
 
-    sldp --pss-chr CD.KG3.95/ \            # sumstats to analyze
-        --sannot-chr SydhK562Irf1Ifng6h/ \ # signed LD profile to use
-        --background maf5/ \               # signed LD profiles to control for
-        --outfile-stem CD.Irf1 \           # desired output file stem
-        --ld-blocks pickrell_ldblocks.hg19.eur.bed \    # LD block boundaries
-        --svd-stem svds_95percent/ \                    # SVDs of LD blocks
+    sldp --pss-chr CD.KG3.95/            # sumstats to analyze \
+        --sannot-chr SydhK562Irf1Ifng6h/ # signed LD profile to use \
+        --background maf5/               # signed LD profiles to control for \
+        --outfile-stem CD.Irf1           # desired output file stem \
+        --ld-blocks pickrell_ldblocks.hg19.eur.bed    # LD block boundaries \
+        --svd-stem svds_95percent/                    # SVDs of LD blocks \
         --bfile-chr plink_files/1000G.EUR.QC.hm3_noMHC. # SNP metadata
 
 ## Creating a config file to store defaults
