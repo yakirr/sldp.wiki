@@ -57,7 +57,12 @@ We're now ready to run `sldp` on our data. The following command will do so.
         --outfile-stem CD.Irf1 \
         --ld-blocks pickrell_ldblocks.hg19.eur.bed \
         --svd-stem svds_95percent/ \
-        --bfile-chr plink_files/1000G.EUR.QC.hm3_noMHC.
+        --bfile-reg-chr plink_files/1000G.EUR.QC.hm3_noMHC. \
+        --seed 0
+
+(The option `--seed 0` is not necessary for a real analysis; it seeds the python random number generator to ensure that the empirical p-value you get will be exactly the same as ours here.)
+
+If all went well, you should see an estimated functional correlation (r_f) of `4.7%`, with a z-score of `3.3` and a p-value of `0.000949`.
 
 ## Creating a config file to store defaults
 
