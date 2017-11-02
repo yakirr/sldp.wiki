@@ -42,7 +42,7 @@ Note: if you want to parallelize this over chromosomes, you can have the `prepro
 
 The `preprocessannot` tool from the `sldp` package turns signed functional annotations into signed LD profiles. To get started, you need a reference panel with genotype information at the same set of SNPs that you'll have a signed functional annotation for. The match doesn't have to be perfect, but the better it is, the better powered you'll be. You can download a reference panel with information on approximately 10 million SNPs created from 1000 Genomes Phase 3 Europeans using the following code.
 
-    wget https://data.broadinstitute.org/alkesgroup/SLDP/annots/KG3.tar.gz &&
+    wget https://data.broadinstitute.org/alkesgroup/SLDP/KG3.tar.gz &&
     tar -xzf KG3.tar.gz &&
     rm KG3.tar.gz
 
