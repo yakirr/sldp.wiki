@@ -62,7 +62,7 @@ We're now ready to run `sldp` on our data. The following command will do so.
 
 (The option `--seed 0` is not necessary for a real analysis; it seeds the python random number generator to ensure that the empirical p-value you get will be exactly the same as ours here.)
 
-If all went well, you should see an estimated functional correlation (r_f) of `4.7%`, with a z-score of `3.3` and a p-value of `0.000949`.
+If all went well, you should see an estimated functional correlation (`rf`) of `4.7%`, with a z-score of `3.3` and a p-value of `0.000949`.
 
 ## Creating a config file to store defaults
 
