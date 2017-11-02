@@ -1,6 +1,14 @@
 This page describes how to pre-process the data behind the [[minimal example|minimal-example]].
 
-## For summary statistics
+All of the sections in this page require you to have a reference panel in plink format for a large set of potentially causal SNPs. The following code snippet will download our 1000 Genomes Phase 3 European reference panel (approximately 10M SNPs and approximately 500 people).
+
+    wget https://data.broadinstitute.org/alkesgroup/SLDP/annots/KG3.tar.gz &&
+    tar -xzf KG3.tar.gz &&
+    rm KG3.tar.gz
+
+(Note that this is different from the download of `KG3.hm3.tar.gz` that you carried out in the [[minimal example|minimal-example]]; that reference panel only has information on the approximately 1 million SNPs that are used in the actual regression performed by `sldp`.)
+
+## Preprocessing summary statistics
 
 (Note: this section requires that you have a [pre-processed reference panel](#for-reference-panels).)
 
@@ -39,17 +47,11 @@ You can save yourself some typing by creating the config file described in the [
 
 Note: if you want to parallelize this over chromosomes, you can have the `preprocesspheno` command just look at the i-th chromosome by adding the flag `--chroms i`.
 
-## For signed functional annotations
+## Preprocessing signed functional annotations
 
-The `preprocessannot` tool from the `sldp` package turns signed functional annotations into signed LD profiles. To get started, you need a reference panel with genotype information at the same set of SNPs that you'll have a signed functional annotation for. The match doesn't have to be perfect, but the better it is, the better powered you'll be. You can download a reference panel with information on approximately 10 million SNPs created from 1000 Genomes Phase 3 Europeans using the following code.
+The `preprocessannot` tool from the `sldp` package turns signed functional annotations into signed LD profiles.
 
-    wget https://data.broadinstitute.org/alkesgroup/SLDP/KG3.tar.gz &&
-    tar -xzf KG3.tar.gz &&
-    rm KG3.tar.gz
-
-(Note that this is different from the download of `KG3.hm3.tar.gz` that you carried out in the [[minimal example|minimal-example]]; that reference panel only has information on the approximately 1 million SNPs that are used in the actual regression performed by `sldp`.)The input format for signed functional annotations has two options
-
-Next, you'll need a signed functional annotation. The input format for this is to have one file per chromosome, with filenames in the format name.i.sannot.gz, where i represents chromosome number and runs from 1 to 22. Each of these files should be tab-delimited, should contain one line per SNP, and should look like this
+To see how this works, you'll need a signed functional annotation. The input format for this is to have one file per chromosome, with filenames in the format name.i.sannot.gz, where i represents chromosome number and runs from 1 to 22. Each of these files should be tab-delimited, should contain one line per SNP, and should look like this
 
     SNP        A1      A2      annotname
     rs7526076  A       G       0.3
@@ -83,17 +85,11 @@ If you've correctly pre-processed your annotation, you should see the files `Syd
 
 Note: if you want to parallelize this procedure over chromosomes, you can have the `preprocessannot` command just look at the i-th chromosome by adding the flag `--chroms i`.
 
-## For reference panels
+## Preprocessing a reference panel
 
 The `preprocessrefpanel` tool from the `sldp` package computes a truncated singular value decomposition (SVD) for each LD block in the reference panel. These SVDs are later used to weight the regression conducted by `sldp`.
 
-You'll need to have your reference panel in plink format. To see as an example how to process our 1000 Genomes Phase 3 European reference panel, first download the genotype data.
-
-    wget https://data.broadinstitute.org/alkesgroup/SLDP/annots/KG3.tar.gz &&
-    tar -xzf KG3.tar.gz &&
-    rm KG3.tar.gz
-
-Then run
+To run the tool on our 1000 Genomes Phase 3 Europeans reference panel, first download the reference panel (see above) and then execute
 
     preprocessrefpanel --svd-stem svds_95percent \
         --bfile-chr plink_files/1000G.EUR.QC. \
