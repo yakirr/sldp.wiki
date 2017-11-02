@@ -25,10 +25,11 @@ You can now preprocess your summary statistics with `sldp` by running the follow
 
     preprocesspheno --sumstats-stem CD \
         --refpanel-name KG3.95 \
-        --svd-stem svds_95percent \
+        --svd-stem svds_95percent/ \
         --print-snps 1000G_hm3_noMHC.rsid \
         --ldscores-chr LDscore/LDscore. \
-        --ld-blocks pickrell_ldblocks.hg19.eur.bed
+        --ld-blocks pickrell_ldblocks.hg19.eur.bed \
+        --bfile-chr plink_files/1000G.EUR.QC.
 
 You can save yourself some typing by creating the config file described in the [[minimal example|minimal-example#creating-a-config-file-to-store-defaults]] tutorial) and then just running
 
