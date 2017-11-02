@@ -64,7 +64,7 @@ We're now ready to run `sldp` on our data. The following command will do so.
 
 If all went well, you should see an estimated functional correlation (`rf`) of `4.7%`, with a z-score of roughly `3.3052` and a p-value of `0.000949`.
 
-Experimental feature: if you want to see specific loci where a) there is at least one genome-wide significant SNP for Crohn's, and b) the local relationship between IRF1 binding and Crohn's risk is strong and agrees in direction with the genome-wide trend, try running the above command but adding the flag `--tell-me-stories 0.05`, which will cause the software to print plots of such genomic regions for every result with a p-value less than `0.05`.
+Experimental feature: if you want to see specific loci where a) there is at least one genome-wide significant SNP for Crohn's, and b) the local relationship between IRF1 binding and Crohn's risk is strong and agrees in direction with the genome-wide trend, try running the above command but adding the flag `--tell-me-stories 0.05`. This flag will cause the software to create plots of genomic regions that meet these criterion, for every annotation whose p-value for directional association to the phenotype is less than `0.05` (and hence for the IRF1 annotation, whose p-value with Crohn's meets this criterion).
 
 ## Creating a config file to store defaults
 
