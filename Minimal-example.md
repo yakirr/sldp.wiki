@@ -64,6 +64,8 @@ We're now ready to run `sldp` on our data. The following command will do so.
 
 If all went well, you should see an estimated functional correlation (`rf`) of `4.7%`, with a z-score of roughly `3.3052` and a p-value of `0.000949`.
 
+Experimental feature: if you want to see specific loci where a) there is at least one genome-wide significant SNP for Crohn's, and b) the local relationship between IRF1 binding and Crohn's risk is strong and agrees in direction with the genome-wide trend, try running the above command but adding the flag `--tell-me-stories 0.05`, which will cause the software to print plots of such genomic regions for every result with a p-value less than `0.05`.
+
 ## Creating a config file to store defaults
 
 To make your life easier, you can store some of the uninteresting options for `sldp` and its associated utilities in a config file so that you don't have to re-type them as command-line options many times. To do this, create a file called `sldp.config.json` in the working directory, and try copying the following contents into the file. (The example below includes settings for other `sldp`-associated utilities as well, so you may not recognize all the entries.)
