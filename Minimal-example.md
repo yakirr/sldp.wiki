@@ -53,7 +53,7 @@ We're now ready to run `sldp` on our data. The following command will do so.
 
     sldp --pss-chr CD.KG3.95/ \
         --sannot-chr SydhK562Irf1Ifng6h/ \
-        --background maf5/ \
+        --background-sannot-chr maf5/ \
         --outfile-stem CD.Irf1 \
         --ld-blocks pickrell_ldblocks.hg19.eur.bed \
         --svd-stem svds_95percent/ \
@@ -75,7 +75,7 @@ To make your life easier, you can store some of the uninteresting options for `s
         "ldscores-chr":"LDscore/LDscore.",
         "svd-stem":"svds_95percent/",
         "ld-blocks":"pickrell_ldblocks.hg19.eur.bed",
-        "background-sannot-chr":"maf5/"
+        "background-sannot-chr":["maf5/"]
     }
 
 Once you've done this, you can run the same analysis as above by typing
