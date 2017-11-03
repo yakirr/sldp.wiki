@@ -1,9 +1,9 @@
-[[Home|home]]
+**[[Home|home]]**
 
-[[Minimal example|minimal-example]]
+**[[Minimal example|minimal-example]]**
 
-[[Data|data]]
+**[[Data|data]]**
 
-[[Preprocessing instructions|preprocessing-instructions]]
+**[[Preprocessing instructions|preprocessing-instructions]]**
 
-[[Molecular traits|molecular-traits]]
+**[[Molecular traits|molecular-traits]]**
