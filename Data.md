@@ -2,7 +2,7 @@ There are three types of data available for download.
 
 ## Annotations
 
-* [Individual tarballs](https://data.broadinstitute.org/alkesgroup/SLDP/annots/) for each of the 382 signed functional annotations derived from ENCODE ChIP-seq experiments analyzed in Reshef et al. 2017, along with signed LD profiles for those annotations.
+* [Individual tarballs](https://data.broadinstitute.org/alkesgroup/SLDP/annots/) for each of the 382 signed functional annotations derived from ENCODE ChIP-seq experiments analyzed in Reshef et al. 2017, along with signed LD profiles for those annotations. Each tarball contains files `{1..22}.sannot.gz` which are the raw annotation split into chromosomes, and `{1..22}.RV.gz` which are the signed LD profiles split into chromosomes.
 * [Single tarball](https://data.broadinstitute.org/alkesgroup/SLDP/allannots.tar) containing all 382 signed annotations and signed LD profiles.
 * [Basic metadata](https://data.broadinstitute.org/alkesgroup/SLDP/metadata.tsv) about the 382 annotations.
 * [Signed functional annotations describing the 5-MAF-bin signed background model](https://data.broadinstitute.org/alkesgroup/SLDP/background/) introduced in Reshef et al. 2017, along with signed LD profiles.
