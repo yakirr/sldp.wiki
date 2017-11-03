@@ -41,11 +41,13 @@ Next, let's download the reference panel information that we'll need. This has t
 ### GWAS summary statistics for Crohn's disease
 Next, let's download the GWAS summary statistics we'll be analyzing. This code snippet downloads a version of the summary statistics that is preprocessed so that, e.g., its SNPs and allele codings match those of our reference panel. If you'd like to process your own summary statistics, see our [[preprocessing instructions|preprocessing-instructions]].
 
-    wget https://data.broadinstitute.org/alkesgroup/SLDP/CD.pss.tar.gz &&
-    tar -zxf CD.pss.tar.gz &&
-    rm CD.pss.tar.gz
+    wget https://data.broadinstitute.org/alkesgroup/SLDP/sumstats/complex/CD.tar.gz &&
+    tar -zxf CD.tar.gz &&
+    rm CD.tar.gz
 
 (This download also includes the original, unprocessed summary statistics in the file `CD.sumstats.gz`.)
+
+All of the preprocessed summary statistics analyzed in Reshef et al. 2017 are available for download at `https://data.broadinstitute.org/alkesgroup/SLDP/sumstats/`.
 
 ## Run `sldp`
 
