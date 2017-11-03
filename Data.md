@@ -1,4 +1,4 @@
-There are three types of data available for download.
+There are three categories of data available for download.
 
 ## Annotations
 
