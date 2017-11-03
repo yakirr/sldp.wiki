@@ -29,7 +29,7 @@ Once you've got a file in this format, download the list of regression SNPs, alo
     tar -zxvf LDscore.tar.gz &&
     rm LDscore.tar.gz
 
-You can now preprocess your summary statistics with `sldp` by running the following command.
+You can now preprocess your summary statistics with `sldp` by running the following command, which would pre-process the file `CD.sumstats.gz`.
 
     preprocesspheno --sumstats-stem CD \
         --refpanel-name KG3.95 \
@@ -38,6 +38,8 @@ You can now preprocess your summary statistics with `sldp` by running the follow
         --ldscores-chr LDscore/LDscore. \
         --ld-blocks pickrell_ldblocks.hg19.eur.bed \
         --bfile-chr plink_files/1000G.EUR.QC.
+
+You can download summary statistics in `.sumstats.gz` format for all the traits analyzed in Reshef et al. 2017 from `https://data.broadinstitute.org/alkesgroup/SLDP/sumstats/`. The `.tar.gz` files available there contain both `.sumstats.gz` files for each trait as well preprocessed versions of those files preprocessed using our 1000 Genomes Europeans reference panel.
 
 You can save yourself some typing by creating the config file described in the [[minimal example|minimal-example#creating-a-config-file-to-store-defaults]] tutorial) and then just running
 
