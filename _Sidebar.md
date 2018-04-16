@@ -5,5 +5,3 @@
 **[[Data|data]]**
 
 **[[Preprocessing instructions|preprocessing-instructions]]**
-
-**[[Molecular traits|molecular-traits]]**
