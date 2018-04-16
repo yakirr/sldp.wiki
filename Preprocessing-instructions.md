@@ -8,7 +8,7 @@ All of the sections in this page require you to have a reference panel in plink 
 
 (Note that this is different from the download of `KG3.hm3.tar.gz` that you carried out in the [[minimal example|minimal-example]]; that reference panel only has information on the approximately 1 million SNPs that are used in the actual regression performed by `sldp`.)
 
-## You may not need all this!
+## Wait, you may not need all this!
 
 If you're looking for a quick and dirty solution and you've downloaded the reference panel as described above, you can run the `sldp` command directly on summary statistics and signed functional annotations that are not pre-processed, using a command like this
 
@@ -21,7 +21,7 @@ This command will automatically pre-process `CD.sumstats.gz` and `SydhK562Irf1If
 
 This command does assume that you have a [pre-processed reference panel](#for-reference-panels); you can download a European reference panel using the [[instructions in the minimal example|minimal-example#reference-panel-information]].
 
-If you're still interested in doing the pre-processing by yourself, read on.
+Okay. If you're still interested in doing the pre-processing by yourself, read on.
 
 ## Preprocessing summary statistics
 
