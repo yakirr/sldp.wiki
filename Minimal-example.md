@@ -1,5 +1,7 @@
 This tutorial will show you how to run a minimal example of `sldp`. The tutorial will take you through installation, data download, and running of the tool. We will use `sldp` to ask whether alleles that are predicted to increase the binding of the transcription factor IRF1 have a genome-wide tendency to increase Crohn's disease risk.
 
+(If you want to quickly run `sldp` on new summary statistics or a new signed functional annotation rather than on annotations/phenotypes that we've already pre-processed, check out the quick-and-dirty section of our preprocessing instructions page|Preprocessing-instructions#wait-you-may-not-need-all-this]].)
+
 ## In brief...
 
 Copy and paste into your terminal each of the code snippets, in order, up to and including the section entitled "Run `sldp`".
