@@ -81,6 +81,7 @@ To make your life easier, you can store some of the uninteresting options for `s
         "ldscores-chr":"LDscore/LDscore.",
         "svd-stem":"svds_95percent/",
         "ld-blocks":"pickrell_ldblocks.hg19.eur.bed",
+        "refpanel-name":"KG3.95",
         "background-sannot-chr":["maf5/"]
     }
 
