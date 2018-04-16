@@ -11,7 +11,7 @@ If you're looking for a quick and dirty solution, you can run the `sldp` command
 
 This command will automatically pre-process `CD.sumstats.gz` and `SydhK562Irf1Ifng6h/{1..22}.sannot.gz` using default settings and will then run `sldp` on the resulting pre-processed files. If the command sees existing pre-processed files then it automatically uses them rather than repeating the pre-processing.
 
-This command requires two things. 1) That you set up a config file to store default settings, as described in the [[minimal example|minimal-example#creating-a-config-file-to-store-defaults]]. 2) That you download all the [[reference panel files listed on our data page|Data#1000-genomes-reference-panel-information]].
+This command requires two things: 1) that you download all the [[reference panel files listed on our data page|Data#1000-genomes-reference-panel-information]], and 2) that you set up a config file, as described in the [[minimal example|minimal-example#creating-a-config-file-to-store-defaults]], to store default settings and tell `sldp` where the files you downloaded are located.
 
 Okay. If you're still interested in doing the pre-processing by yourself, read on.
 
