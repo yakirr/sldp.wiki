@@ -19,7 +19,7 @@ If you're looking for a quick and dirty solution and you've downloaded the refer
 
 This command will automatically pre-process `CD.sumstats.gz` and `SydhK562Irf1Ifng6h/{1..22}.sannot.gz` using default settings and will then run `sldp` on the resulting pre-processed files. If the command sees existing pre-processed files then it automatically uses them rather than repeating the pre-processing.
 
-This command does assume that you have a [pre-processed reference panel](#for-reference-panels); you can download a European reference panel using the [[instructions in the minimal example|minimal-example#reference-panel-information]].
+This command does assume that you've set up a config file to store default settings, as described in the [[minimal example|minimal-example#creating-a-config-file-to-store-defaults]].
 
 Okay. If you're still interested in doing the pre-processing by yourself, read on.
 
