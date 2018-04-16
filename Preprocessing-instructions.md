@@ -1,16 +1,8 @@
 This page describes how to pre-process the data behind the [[minimal example|minimal-example]].
 
-All of the sections in this page require you to have a reference panel in plink format for a large set of potentially causal SNPs. The following code snippet will download our 1000 Genomes Phase 3 European reference panel (approximately 10M SNPs and approximately 500 people).
-
-    wget https://data.broadinstitute.org/alkesgroup/SLDP/annots/KG3.tar.gz &&
-    tar -xzf KG3.tar.gz &&
-    rm KG3.tar.gz
-
-(Note that this is different from the download of `KG3.hm3.tar.gz` that you carried out in the [[minimal example|minimal-example]]; that reference panel only has information on the approximately 1 million SNPs that are used in the actual regression performed by `sldp`.)
-
 ## Wait, you may not need all this!
 
-If you're looking for a quick and dirty solution and you've downloaded the reference panel as described above, you can run the `sldp` command directly on summary statistics and signed functional annotations that are not pre-processed, using a command like this
+If you're looking for a quick and dirty solution, you can run the `sldp` command directly on summary statistics and signed functional annotations that are not pre-processed, using a command like this
 
     sldp --sumstats-stem CD \              # sumstats to analyze
         --sannot-chr SydhK562Irf1Ifng6h/ \ # path to signed functional annotation
@@ -19,9 +11,19 @@ If you're looking for a quick and dirty solution and you've downloaded the refer
 
 This command will automatically pre-process `CD.sumstats.gz` and `SydhK562Irf1Ifng6h/{1..22}.sannot.gz` using default settings and will then run `sldp` on the resulting pre-processed files. If the command sees existing pre-processed files then it automatically uses them rather than repeating the pre-processing.
 
-This command does assume that you've set up a config file to store default settings, as described in the [[minimal example|minimal-example#creating-a-config-file-to-store-defaults]].
+This command requires two things. 1) That you set up a config file to store default settings, as described in the [[minimal example|minimal-example#creating-a-config-file-to-store-defaults]]. 2) That you download all the [[reference panel files listed on our data page|Data#1000-genomes-reference-panel-information]].
 
 Okay. If you're still interested in doing the pre-processing by yourself, read on.
+
+## Pre-requisites
+
+All of the sections in this page require you to have a reference panel in plink format for a large set of potentially causal SNPs. The following code snippet will download our 1000 Genomes Phase 3 European reference panel (approximately 10M SNPs and approximately 500 people).
+
+    wget https://data.broadinstitute.org/alkesgroup/SLDP/annots/KG3.tar.gz &&
+    tar -xzf KG3.tar.gz &&
+    rm KG3.tar.gz
+
+(Note that this is different from the download of `KG3.hm3.tar.gz` that you carried out in the [[minimal example|minimal-example]]; that reference panel only has information on the approximately 1 million SNPs that are used in the actual regression performed by `sldp`.)
 
 ## Preprocessing summary statistics
 
