@@ -15,7 +15,7 @@ This command requires two things: 1) that you download all the [[reference panel
 
 Okay. If you're still interested in doing the pre-processing by yourself, read on.
 
-## Pre-requisites
+## Prerequisites
 
 All of the sections in this page require you to have a reference panel in plink format for a large set of potentially causal SNPs. The following code snippet will download our 1000 Genomes Phase 3 European reference panel (approximately 10M SNPs and approximately 500 people).
 
