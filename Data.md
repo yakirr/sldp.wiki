@@ -6,7 +6,7 @@ There are three categories of data available for download.
 * [Single tarball](https://data.broadinstitute.org/alkesgroup/SLDP/annots/basset.tar) containing all 382 signed annotations and signed LD profiles.
 * [Basic metadata](https://data.broadinstitute.org/alkesgroup/SLDP/annots/basset.metadata.tsv) about the 382 annotations.
 * [Additional annotations](https://data.broadinstitute.org/alkesgroup/SLDP/annots/other) created using DeepSEA, GTRD, and HOCOMOCO and analyzed in Reshef et al. 2018.
-* [Signed functional annotations describing the 5-MAF-bin signed background model](https://data.broadinstitute.org/alkesgroup/SLDP/background/) introduced in Reshef et al. 2017, along with signed LD profiles.
+* [Signed functional annotations describing the 5-MAF-bin signed background model](https://data.broadinstitute.org/alkesgroup/SLDP/background/) introduced in Reshef et al. 2018, along with signed LD profiles.
 
 ## Phenotypes
 
