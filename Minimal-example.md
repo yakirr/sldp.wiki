@@ -49,7 +49,7 @@ Next, let's download the GWAS summary statistics we'll be analyzing. This code s
 
 (This download also includes the original, unprocessed summary statistics in the file `CD.sumstats.gz`.)
 
-All of the preprocessed summary statistics analyzed in Reshef et al. 2017 are available for download in the [summary statistics](https://data.broadinstitute.org/alkesgroup/SLDP/sumstats/) portion of our data page.
+All of the preprocessed summary statistics analyzed in Reshef et al. 2018 are available for download in the [summary statistics](https://data.broadinstitute.org/alkesgroup/SLDP/sumstats/) portion of our data page.
 
 ## Run `sldp`
 
