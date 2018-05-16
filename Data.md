@@ -4,7 +4,7 @@ There are three categories of data available for download.
 
 * [Individual tarballs](https://data.broadinstitute.org/alkesgroup/SLDP/annots/basset/) for each of the 382 Basset-based signed functional annotations derived from ENCODE ChIP-seq experiments analyzed in Reshef et al. 2018, along with signed LD profiles for those annotations. Each tarball contains files `{1..22}.sannot.gz` which are the raw annotation split into chromosomes, and `{1..22}.RV.gz` which are the signed LD profiles split into chromosomes.
 * [Single tarball](https://data.broadinstitute.org/alkesgroup/SLDP/annots/basset.tar) containing all 382 signed annotations and signed LD profiles.
-* [Basic metadata](https://data.broadinstitute.org/alkesgroup/SLDP/annot/basset.metadata.tsv) about the 382 annotations.
+* [Basic metadata](https://data.broadinstitute.org/alkesgroup/SLDP/annots/basset.metadata.tsv) about the 382 annotations.
 * [Additional annotations](https://data.broadinstitute.org/alkesgroup/SLDP/annots/other) created using DeepSEA, GTRD, and HOCOMOCO and analyzed in Reshef et al. 2018.
 * [Signed functional annotations describing the 5-MAF-bin signed background model](https://data.broadinstitute.org/alkesgroup/SLDP/background/) introduced in Reshef et al. 2017, along with signed LD profiles.
 
