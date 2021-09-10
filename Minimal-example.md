@@ -17,7 +17,7 @@ First, let's download the signed LD profile for IRF1 binding. If you'd like to c
 
     wget https://data.broadinstitute.org/alkesgroup/SLDP/annots/basset/SydhK562Irf1Ifng6h.tar.gz &&
     tar -xf SydhK562Irf1Ifng6h.tar.gz &&
-    rm SydhK562Irf1Ifng6h.tar
+    rm SydhK562Irf1Ifng6h.tar.gz
 
 You can browse a set of 382 signed LD profiles by navigating to the `annots/basset` folder on our [data page](https://data.broadinstitute.org/alkesgroup/SLDP/), or [download all of them at once](https://data.broadinstitute.org/alkesgroup/SLDP/annots/basset.tar).
 
