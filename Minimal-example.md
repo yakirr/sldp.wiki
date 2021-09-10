@@ -15,8 +15,8 @@ Before beginning, make sure you've installed `sldp` by following the instruction
 ### Signed LD profiles
 First, let's download the signed LD profile for IRF1 binding. If you'd like to create your own signed LD profiles, either because you have a new annotation or would like to use a different reference panel, take a look at our [[preprocessing instructions|preprocessing-instructions]].
 
-    wget https://data.broadinstitute.org/alkesgroup/SLDP/annots/basset/SydhK562Irf1Ifng6h.tar &&
-    tar -xf SydhK562Irf1Ifng6h.tar &&
+    wget https://data.broadinstitute.org/alkesgroup/SLDP/annots/basset/SydhK562Irf1Ifng6h.tar.gz &&
+    tar -xf SydhK562Irf1Ifng6h.tar.gz &&
     rm SydhK562Irf1Ifng6h.tar
 
 You can browse a set of 382 signed LD profiles by navigating to the `annots/basset` folder on our [data page](https://data.broadinstitute.org/alkesgroup/SLDP/), or [download all of them at once](https://data.broadinstitute.org/alkesgroup/SLDP/annots/basset.tar).
